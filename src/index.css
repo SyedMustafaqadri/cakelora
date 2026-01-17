@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-crushed-berry-500: #9D174D;
+  --color-pink-mist-400: #F472B6;
+  --color-light-cyan-400: #22D3EE;
+  
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-serif: 'Playfair Display', serif;
+}
+
+@layer base {
+  body {
+    @apply antialiased bg-pink-50 text-slate-900;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif;
+  }
+}
